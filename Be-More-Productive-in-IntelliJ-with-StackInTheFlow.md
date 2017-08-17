@@ -2,35 +2,35 @@ It's risky to leave the development environment and open the browser nowadays, a
 
 StackInTheFlow is an IntelliJ plugin developed by researchers at Virginia Commonwealth University as part of U.S. DARPA funding led by the Industrial Software Systems Group at ABB CRC. Its base functionality is to allow you to query the popular StackOverflow Q&A site without leaving the IDE. However, the tool's strength comes in its ability to intelligently construct queries from your code or from runtime or compile errors. Here are a few examples.
 
-1) Generate a query from the current file or from a block of code by right-clicking and select Auto Query! 
+You can generate a query from the current file or from a block of code by right-clicking and selecting Auto Query. 
 
 ![Auto](https://i.imgur.com/yB7fH5N.gif)
 
-2) Receive recommendations for helpful StackOverflow articles on error messages or when the tool perceives you to be stuck and in need of help.
+Receive recommendations for helpful StackOverflow articles on error messages or when the tool perceives you to be stuck and in need of help.
 
 ![Error](https://i.imgur.com/L9WO8OF.png)
 
-3) StackInTheFlow provides convenient allowances to refine your searches by sorting by different metrics and filtering by specific tags. If you never want to leave the comfort of your keyboard, you can even press <TAB> to add the previous word as a tag.
+StackInTheFlow provides convenient allowances to refine your searches by sorting by different metrics and filtering by specific tags. If you never want to leave the comfort of your keyboard, you can even press <TAB> to add the previous word as a tag.
 
 ![Filter](https://i.imgur.com/NuQF2cl.gif)
 
-##Download
+## Download
 
-The plugin can be downloaded via the StackInTheFlow IntelliJ plugin page or the in-IDE plugin browser.
+The plugin can be downloaded via the [StackInTheFlow IntelliJ plugin page](https://plugins.jetbrains.com/plugin/9653-stackintheflow) or the in-IDE plugin browser.
 
-##Requirements
+## Requirements
 
-StackInTheFlow is compatible with Intellij 2016.2 and later.
+StackInTheFlow is compatible with IntelliJ 2016.2 and later.
 
-##Source
+## Source
 
-The source of StackInTheFlow is available on GitHub.
+The source of StackInTheFlow is available [on GitHub](https://github.com/vcu-swim-lab/stack-intheflow/).
 
-##License
+## License
 
-MIT
+[MIT](https://en.wikipedia.org/wiki/MIT_License)
 
 ##Contact
 
-VCU Software Improvement Lab
+VCU Softwre Improvement Lab
 vcuswim@gmail.com
