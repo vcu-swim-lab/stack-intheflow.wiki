@@ -34,4 +34,5 @@ The source of StackInTheFlow is available [on GitHub](https://github.com/vcu-swi
 
 ## Contact
 
-[VCU Software Improvement Lab](mailto:vcuswim@gmail.com)
+[VCU Software Improvement Lab](http://vcu-swim-lab.github.io/)
+vcuswimlab@gmail.com
